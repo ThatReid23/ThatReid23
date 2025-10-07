@@ -15,7 +15,6 @@ Welcome to my GitHub profile! I build projects, experiment with AI, and create c
 ## 🚀 Projects & Work
 Check out some of my favorite repositories:  
 
-- [Reidweb_v3vv](https://github.com/ryyReid/Reidweb_v3vv) – My personal HTML games hub  
 - [Family AI Fabric](https://github.com/ryyReid/Family-AI-Fabric) – Multi-agent AI workflow framework  
 - [llm_manager-v2](https://github.com/ryyReid/llm_manager-v2) – Flask app to manage multiple LLMs  
 - [ChatInterface](https://github.com/ThatReid23/ChatInterface) – Custom web chat interface  
