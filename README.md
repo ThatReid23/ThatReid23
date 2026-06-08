@@ -1,36 +1,67 @@
-# 👋 Hi, I'm Reid!
+I'm a builder working on local-first AI systems, agent tools, and web interfaces.
 
-Welcome to my GitHub profile! I build projects, experiment with AI, and create cool web experiences.  
+Most of my projects are experiments around one bigger idea:
+
+> What would a personal AI system look like if it could plan, code, remember, verify, and run mostly on local hardware?
+
+Right now I'm focused on building **Frank** — a small AI kernel that connects memory, tools, planning, verification, and agent workflows into one system.
+
+## What I'm into
+
+- Local LLMs and offline AI tools
+- Multi-agent systems
+- Coding assistants
+- Automation
+- Web interfaces
+- Personal AI operating systems
+- Hardware-powered AI workflows
+
+## My setup
+
+- Windows 11
+- Ryzen 5 5500
+- RTX 3070
+- RTX 2080 Ti
+- LM Studio / llama.cpp
+- Python, HTML, CSS, JavaScript
+
+## Main projects
+
+### Frank / AI Kernel
+
+A local-first AI system for planning, memory, tools, verification, and agent execution.
+
+Status: early build, actively changing.
+
+### Hollowgreen Coder
+
+An agentic coding assistant with planner, coder, and verifier steps running over a local model.
+
+### LLM Manager
+
+A Flask app for managing multiple local LLMs and interacting with them through a simple interface.
+
+### ChatInterface
+
+A custom web chat interface with authentication, history, and local AI integration.
+
+## What I'm learning right now
+
+- Better agent loops
+- Tool calling
+- Memory systems
+- Local model performance
+- Multi-model workflows
+- How to make AI systems feel less like demos and more like real software
+
+## Why I build
+
+I like making things that feel alive.
+
+Not just a chatbot.  
+Not just a wrapper.  
+Something closer to a personal system that can help think, build, test, and improve over time.
 
 ---
 
-## ⚡ About Me
-- 💻 Main PC: Windows 11, AMD Ryzen 5 5500, RTX 3070  
-- 🖥️ Also run Linux servers for Minecraft and AI projects  
-- 🎨 Web dev: HTML/CSS/JS with animated and interactive designs  
-- 🤖 AI/ML: Building multi-PC LLM inference systems and automation  
-
----
-
-## 🚀 Projects & Work
-Check out some of my favorite repositories:  
-
-- [Family AI Fabric](https://github.com/ryyReid/Family-AI-Fabric) – Multi-agent AI workflow framework  
-- [llm_manager-v2](https://github.com/ryyReid/llm_manager-v2) – Flask app to manage multiple LLMs  
-- [ChatInterface](https://github.com/ThatReid23/ChatInterface) – Custom web chat interface  
-
----
-
-## 📊 GitHub Stats
-![Reid's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThatReid23&theme=dark&show_icons=true)
-
----
-
-## 🌟 Connect
-- GitHub: [https://github.com/ryyReid](https://github.com/ryyReid)  
-- Portfolio: [https://ryyreid.github.io/Reidweb_v3vv/](https://ryyreid.github.io/Reidweb_v3vv/)  
-
----
-
-> “Code, create, and experiment.”  
-
+Code, create, break, rebuild.
